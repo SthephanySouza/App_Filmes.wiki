@@ -1,0 +1,1 @@
+A API conterá as classes filme, ator, diretor e gênero e seus métodos sendo deletar, apenas para a classe filme, alterar, inserir e consultar.

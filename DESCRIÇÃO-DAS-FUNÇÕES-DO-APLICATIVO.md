@@ -1,0 +1,1 @@
+O aplicativo terá funções de login, cadastro e consultar filmes.
